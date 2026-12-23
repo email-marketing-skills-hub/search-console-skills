@@ -9,7 +9,6 @@
   },
   "homepage": "https://automations.app/",
   "repository": "https://github.com/email-marketing-skills-hub/search-console-skills",
-  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": [
     "Search Console",
