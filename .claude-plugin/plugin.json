@@ -1,0 +1,26 @@
+{
+  "name": "search-console-skills",
+  "displayName": "Search Console Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "12 advanced Search Console SEO operations skills for content decay, search demand, CTR experiments, competing URLs, localization, brand strategy, migrations, structured data and decision logs.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/search-console-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Search Console",
+    "SEO operations",
+    "content decay",
+    "SEO strategy",
+    "CTR experiments",
+    "search demand",
+    "site migrations",
+    "international SEO",
+    "structured data",
+    "agent skills"
+  ]
+}
