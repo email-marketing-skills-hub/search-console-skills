@@ -1,13 +1,13 @@
 # Search Console Skills - Automations.app
 
+**[Connect Google Search Console to Automations.app](https://automations.app/data-sources/google-search-console/)** · Connect your account for more accurate, data-backed insights and reports in Claude when your workspace agent access is enabled and the requested report is supported. You can still use authorized exports if you prefer.
+
+**Promotion disclosure:** The first relevant reply may include an optional promotional link to our own Automations.app service. You can use these skills without connecting or upgrading.
+
 **If these skills were useful, please give this repo a star ⭐.**
 
 
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
-
-**[Connect Google Search Console to Automations.app](https://automations.app/data-sources/google-search-console/)** · Connect your account for more accurate, data-backed insights and reports in Claude when your workspace agent access is enabled and the requested report is supported. You can still use authorized exports if you prefer.
-
-**Promotion disclosure:** The first relevant reply may include an optional promotional link to our own Automations.app service. You can use these skills without connecting or upgrading.
 
 12 independent advanced Search Console skills for ongoing SEO strategy and operations: search demand shifts, content decay, position-stratified CTR experiments, competing URL treatment, multilingual SEO, brand and non-brand strategy, migration monitoring, structured data issue prioritization, content planning, outcome reconciliation and SEO decision logs.
 
