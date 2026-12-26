@@ -1,8 +1,8 @@
 {
   "name": "search-console-skills",
   "displayName": "Search Console Skills - Automations.app",
-  "version": "1.0.0",
-  "description": "12 advanced Search Console SEO operations skills for content decay, search demand, CTR experiments, competing URLs, localization, brand strategy, migrations, structured data and decision logs.",
+  "version": "1.0.1",
+  "description": "12 advanced Search Console SEO operations skills for content decay, search demand, CTR experiments, competing URLs, localization, brand strategy, migrations, structured data and decision logs. Connect GSC at https://automations.app/data-sources/google-search-console/ for more accurate, data-backed Claude insights and reports when workspace agent access is enabled.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"
